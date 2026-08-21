@@ -3,13 +3,13 @@ Logistics Operations & Supply Chain Performance Analysis
 
 Transforming logistics data into actionable insights on shipment performance, product distribution, carrier efficiency, routes, and freight costs using Power BI.
 
-📊 Dashboard Preview
+
 
 ![Dashboard_lmages](PrimeRoof-Building-Materials-Analysis/Dashboard_lmages/PrimeRoof_Logistics_Executive.PNG)
 
-![Dashboard_lmages](PrimeRoof_Building_Materials/Dashboard_lmages/PrimeRoof_Product_&_Logistics.PNG)
+![Dashboard_lmages](PrimeRoof-Building-Materials-Analysis/Dashboard_lmages/PrimeRoof_Product_&_Logistics.PNG)
 
-![Dashboard_lmages](PrimeRoof_Building_Materials/Dashboard_lmages/PrimeRoof_Route_Efficiency.PNG)
+![Dashboard_lmages](PrimeRoof-Building-Materials-Analysis/Dashboard_lmages/PrimeRoof_Route_Efficiency.PNG)
 
 ---
 
@@ -32,7 +32,7 @@ Transforming logistics data into actionable insights on shipment performance, pr
 16. [Project Deliverables](#project-deliverables)
 17. [Author](#author)
 
-
+---
     
 1. Project Overview
 
@@ -54,6 +54,7 @@ Rather than focusing solely on visualization, the project was designed around re
 
 Dataset Note: PrimeRoof Building Materials Ltd. and the dataset used in this project are simulated and were created for portfolio and learning purposes.
 
+---
 2. Business Problem
 
 For a building-material distribution business, logistics performance directly affects customer satisfaction, transportation costs, and operational efficiency.
@@ -69,6 +70,7 @@ Without a centralized analytical view, management may struggle to identify:
 
 The purpose of this project was therefore to build a centralized logistics intelligence dashboard that allows stakeholders to monitor operations and investigate potential performance issues.
 
+---
 3. Project Objectives
 
 The project was designed to:
@@ -84,6 +86,7 @@ The project was designed to:
 • Provide interactive management-level reporting.
 • Translate operational data into actionable business recommendations.
 
+---
 4. Project Scope
 
 The analysis covers five major areas:
@@ -107,6 +110,7 @@ Analysis of freight expenditure across products, warehouses, carriers, and route
 🗺️ Route Efficiency
 
 Analysis of origin-destination routes, shipment volumes, transportation distance, and freight costs.
+---
 
 5. Tools & Technologies
 • Technology	Application
@@ -119,6 +123,7 @@ Analysis of origin-destination routes, shipment volumes, transportation distance
 • Skills Demonstrated
 Data Cleaning · Data Modelling · DAX · Power BI · Business Intelligence · Data Visualization · Supply Chain Analytics · Logistics Analysis · Business Storytelling
 
+---
 6. Repository Structure
 
 ```text
@@ -128,6 +133,7 @@ PrimeRoof-Building-Materials-Analysis/
 │   └── PrimeRoof_Building_Material_Analysis.pbix      # Contains the interactive Excel dashboard  
 │
 ├── Dashboard_Images/
+|   ├── Data_Model.png
 │   ├── PrimeRoof_Logistics_Executive.PNG
 │   ├── PrimeRoof_Product_&_Logistics.PNG
 │   └── PrimeRoof_Route_Efficiency.PNG                  # Dashboard screenshots and exported visuals  
@@ -140,7 +146,8 @@ PrimeRoof-Building-Materials-Analysis/
 │
 └── README.md                                           # Project documentation and overview
 ```
-    
+---    
+
 7. Data Sources & Dataset
 
 The project uses a simulated logistics dataset representing the operations of a roofing-material distribution business. The dataset covers a two-year operational period and contains 15,000 shipment records.
@@ -164,6 +171,8 @@ The dataset includes information relating to:
 
 The dataset was structured to support both operational reporting and deeper logistics analysis.
 
+---
+
 8. Data Preparation & Cleaning
 
 The dataset was prepared before being modelled in Power BI.
@@ -185,6 +194,7 @@ A route field was created by combining origin and destination information, enabl
 
 The transformation process was designed to create a reliable analytical foundation before dashboard development.
 
+---
 9. Data Model & Schema
 
 The Power BI solution uses a star-schema approach to organize the data model.
@@ -212,7 +222,9 @@ Product → Shipment → Warehouse → Carrier → Route → Destination
 
 The model was designed to improve report performance, maintainability, and analytical flexibility.
 
+![Dashboard_lmages](PrimeRoof-Building-Materials-Analysis/Dashboard_lmages/Data_Model.png)
 
+---
 10. Data Analysis
 
 The analysis was built around practical logistics and supply chain questions.
@@ -240,6 +252,7 @@ Carrier Analysis
 • Which carriers have stronger delivery performance?
 • Are higher shipment volumes associated with higher freight efficiency?
 
+---
 11. Dashboard Development
 
 The final Power BI report consists of three focused analytical pages.
@@ -254,8 +267,8 @@ It brings together shipment activity, delivery performance, freight expenditure,
 
 The purpose is to allow decision-makers to quickly understand the overall operational situation before drilling into specific areas.
 
-![Dashboard_lmages](PrimeRoof_Building_Materials/Dashboard_lmages/PrimeRoof_Logistics_Executive.PNG)
-
+![Dashboard_lmages](PrimeRoof-Building-Materials-Analysis/Dashboard_lmages/PrimeRoof_Logistics_Executive.PNG)
+---
 02 — Product & Delivery Performance
 
 Product Distribution & Delivery Performance
@@ -266,8 +279,8 @@ The analysis examines product shipment volumes, transportation weight, freight c
 
 This helps identify how different products contribute to the company's logistics requirements.
 
-![Dashboard_lmages](PrimeRoof_Building_Materials/Dashboard_lmages/PrimeRoof_Product_&_Logistics.PNG)
-
+![Dashboard_lmages](PrimeRoof-Building-Materials-Analysis/Dashboard_lmages/PrimeRoof_Product_&_Logistics.PNG)
+----
 03 — Logistics Cost & Route Efficiency
 
 Route, Carrier & Freight Cost Efficiency
@@ -285,7 +298,9 @@ It examines:
 
 This page is designed to help identify opportunities for cost control and logistics optimization.
 
-![Dashboard_lmages](PrimeRoof_Building_Materials/Dashboard_lmages/PrimeRoof_Route_Efficiency.PNG)
+![Dashboard_lmages](PrimeRoof-Building-Materials-Analysis/Dashboard_lmages/PrimeRoof_Route_Efficiency.PNG)
+
+---
 
 12. Key Insights
 
@@ -320,6 +335,8 @@ This creates an opportunity to evaluate carriers using both service quality and 
 Some routes contribute more significantly to freight expenditure than others.
 
 Route-level analysis provides a foundation for reviewing transportation planning and identifying potential cost-saving opportunities.
+
+---
 
 13. Business Recommendations
 
@@ -359,6 +376,8 @@ Use product weight and shipment volume when allocating transportation resources 
 
 Track transportation costs relative to shipment volume and distance to identify unusual increases and potential inefficiencies.
 
+---
+
 14. Assumptions & Limitations
 
 This project is a simulated portfolio project and does not represent actual PrimeRoof company operations.
@@ -373,6 +392,8 @@ Key limitations include:
 • Predictive modelling was not included in the current version.
 
 Therefore, the findings should be interpreted as analytical demonstrations rather than actual business performance results.
+
+---
 
 15. Future Enhancements
 
@@ -392,6 +413,8 @@ Future iterations of the project could incorporate:
 • Real-world operational data integration
 
 These enhancements would move the project from descriptive analytics toward predictive and prescriptive logistics intelligence.
+
+---
 
 16. Project Deliverables
 
@@ -415,6 +438,8 @@ High-resolution screenshots of the completed Power BI report for portfolio prese
 
 Business problem, methodology, insights, recommendations, assumptions, and future enhancements.
 
+
+---
 17. Author
 Adeyemi Kaosarat Odunayo
 
@@ -426,6 +451,7 @@ Core Skills
 
 Excel · SQL · Power BI · DAX · Data Cleaning · Data Modelling · Data Visualization · Business Intelligence
 
+---
 Areas of Interest
 • Business Intelligence
 • Data Analytics
@@ -433,6 +459,7 @@ Areas of Interest
 • Logistics Analytics
 • Operations Analytics
 
+------
 ⭐ Project Takeaway
 
 This project demonstrates how operational logistics data can be transformed into an interactive Business Intelligence solution that helps stakeholders understand shipment performance, product distribution, carrier efficiency, transportation costs, and opportunities for operational improvement.
