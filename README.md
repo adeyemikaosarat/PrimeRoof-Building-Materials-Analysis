@@ -4,11 +4,14 @@ Logistics Operations & Supply Chain Performance Analysis
 Transforming logistics data into actionable insights on shipment performance, product distribution, carrier efficiency, routes, and freight costs using Power BI.
 
 📊 Dashboard Preview
-![Dashboard_Images](PrimeRoof-Building-Materials-Analysis/Dashboard_Images/PrimeRoof_Logistics_Executive.PNG)
 
-![Dashboard_Images](PrimeRoof-Building-Materials-Analysis/Dashboard_Images/PrimeRoof_Product_&_Logistics.PNG)
+![Dashboard_lmages](PrimeRoof_Building_Materials/Dashboard_lmages/PrimeRoof_Logistics_Executive.PNG)
 
-![Dashboard_Images](PrimeRoof-Building-Materials-Analysis/Dashboard_Images/PrimeRoof_Route_Efficiency.PNG)
+![Dashboard_lmages](PrimeRoof_Building_Materials/Dashboard_lmages/PrimeRoof_Product_&_Logistics.PNG)
+
+![Dashboard_lmages](PrimeRoof_Building_Materials/Dashboard_lmages/PrimeRoof_Route_Efficiency.PNG)
+
+---
 
 📌 Table of Contents
 1. [Project Overview](#project-overview)
@@ -118,22 +121,25 @@ Data Cleaning · Data Modelling · DAX · Power BI · Business Intelligence · D
 
 6. Repository Structure
 
-PrimeRoof_Building_Materials
+```text
+PrimeRoof-Building-Materials-Analysis/
 |
 ├── Dashboard/
-│   └── PrimeRoof_Building_Material_Analysis.pbix
+│   └── PrimeRoof_Building_Material_Analysis.pbix      # Contains the interactive Excel dashboard  
 │
 ├── Dashboard_Images/
 │   ├── PrimeRoof_Logistics_Executive.PNG
 │   ├── PrimeRoof_Product_&_Logistics.PNG
-│   └── PrimeRoof_Route_Efficiency.PNG
+│   └── PrimeRoof_Route_Efficiency.PNG                  # Dashboard screenshots and exported visuals  
 │
 ├── Data/
-│   └── PrimeRoof_Logistics_Dataset.xlsx
+│   └── PrimeRoof_Logistics_Dataset.xlsx                # Cleaned and transformed data used for analysis and dashboard 
 │
-└── Documentation/
-    └── PrimeRoof_Logistics_Report.pptx
-
+├── Documentation/
+|    └── PrimeRoof_Logistics_Report.pptx               # Contains the business insights report
+│
+└── README.md                                           # Project documentation and overview
+```
     
 7. Data Sources & Dataset
 
@@ -248,7 +254,7 @@ It brings together shipment activity, delivery performance, freight expenditure,
 
 The purpose is to allow decision-makers to quickly understand the overall operational situation before drilling into specific areas.
 
-![Dashboard_Images](PrimeRoof-Building-Materials-Analysis/Dashboard_Images/PrimeRoof_Logistics_Executive.PNG)
+![Dashboard_lmages](PrimeRoof_Building_Materials/Dashboard_lmages/PrimeRoof_Logistics_Executive.PNG)
 
 02 — Product & Delivery Performance
 
@@ -260,7 +266,7 @@ The analysis examines product shipment volumes, transportation weight, freight c
 
 This helps identify how different products contribute to the company's logistics requirements.
 
-![Dashboard_Images](PrimeRoof-Building-Materials-Analysis/Dashboard_Images/PrimeRoof_Product_&_Logistics.PNG)
+![Dashboard_lmages](PrimeRoof_Building_Materials/Dashboard_lmages/PrimeRoof_Product_&_Logistics.PNG)
 
 03 — Logistics Cost & Route Efficiency
 
@@ -279,7 +285,7 @@ It examines:
 
 This page is designed to help identify opportunities for cost control and logistics optimization.
 
-![Dashboard_Images](PrimeRoof-Building-Materials-Analysis/Dashboard_Images/PrimeRoof_Route_Efficiency.PNG)
+![Dashboard_lmages](PrimeRoof_Building_Materials/Dashboard_lmages/PrimeRoof_Route_Efficiency.PNG)
 
 12. Key Insights
 
