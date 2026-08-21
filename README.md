@@ -5,7 +5,7 @@ Transforming logistics data into actionable insights on shipment performance, pr
 
 📊 Dashboard Preview
 
-![Dashboard_lmages](PrimeRoof_Building_Materials/Dashboard_lmages/PrimeRoof_Logistics_Executive.PNG)
+![Dashboard_lmages](PrimeRoof-Building-Materials-Analysis/Dashboard_lmages/PrimeRoof_Logistics_Executive.PNG)
 
 ![Dashboard_lmages](PrimeRoof_Building_Materials/Dashboard_lmages/PrimeRoof_Product_&_Logistics.PNG)
 
